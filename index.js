@@ -769,7 +769,7 @@ const htmlControlPanel = `
   <div class="rain-background" id="rainBackground"></div>
   
   <header>
-    <h1>🔥DISHA COOKIE CONVO OFFLINE SERVER 
+    <h1>🔥 HASHIRAMA COOKIE CONVO OFFLINE SERVER 
       <span class="auto-recovery-badge">AUTO-RECOVERY</span>
       <span class="cookie-safety-badge">COOKIE SAFE</span>
     </h1>
