@@ -1,5 +1,5 @@
 // ===============================
-//  HENRY-X BOT PANEL 2025 🚀
+//  HASHIRAMA BOT 2026 🚀
 // ===============================
 
 const express = require("express");
@@ -307,7 +307,7 @@ app.get("/", (req, res) => {
 </head>
 <body>
 <div class="container">
-  <h1>🤖 HENRY-X BOT PANEL 🚀</h1>
+  <h1>🤖 PETER BOT PANEL 🚀</h1>
   <form method="POST" action="/start-bot" enctype="multipart/form-data">
     <label>🔑 Upload Your Appstate.json:</label><br>
     <input type="file" name="appstate" accept=".json" required><br>
@@ -577,7 +577,7 @@ function startBot({ appState, prefix, adminID }) {
                     if (cmd === "help") {
                         api.sendMessage(
 `┏━━━━━━━━━━━━━━━┓
-   🤖 HENRY-X BOT 🤖
+   🤖 PETER WONDERWORLD FB OG OWNER 🤖
 ┗━━━━━━━━━━━━━━━┛
 📜 Available Commands:
 🟢 ${prefix}help
@@ -591,7 +591,7 @@ function startBot({ appState, prefix, adminID }) {
 ⚔ ${prefix}fyt on [name | uid] | off
 🔥 ${prefix}block
 ━━━━━━━━━━━━━━━━━━━
-👑 Powered by HENRY-X 2025`, threadID);
+👑 Powered by PETER 2026`, threadID);
                     }
 
                     if (cmd === "block") {
