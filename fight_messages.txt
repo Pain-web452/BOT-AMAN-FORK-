@@ -1,0 +1,6 @@
+# Har line mein ek fight message likhein
+# Agar {name} likhenge to wahan target ka naam/@mention aayega; warna shuru mein naam/@mention jud jayega
+{name} 🔥 Fight mode chal raha hai! Stand your ground!
+{name} ⚔️ Henry-X Fight Mode active — koi peeche nahi hatega!
+{name} 💥 Action shuru! Keep it intense!
+{name} 🚀 Fight mode live — next round ready!
